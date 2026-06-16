@@ -2,7 +2,7 @@ import { Injectable, BadRequestException } from '@nestjs/common';
 import { DataSource } from 'typeorm';
 import { Sale } from './entities/sale.entity';
 import { SaleDetail } from './entities/sale-detail.entity';
-import { Product } from '../../products/entities/product.entity';
+import { Product } from '../products/entities/product.entity';
 
 @Injectable()
 export class SalesService {

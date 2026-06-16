@@ -3,7 +3,7 @@ import { InjectRepository } from '@nestjs/typeorm';
 import { Repository, DataSource } from 'typeorm';
 import { Purchase } from './entities/purchase.entity';
 import { PurchaseDetail } from './entities/purchase-detail.entity';
-import { Product } from '../../products/entities/product.entity';
+import { Product } from '../products/entities/product.entity';
 
 @Injectable()
 export class PurchasesService {
