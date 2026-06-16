@@ -11,7 +11,8 @@ export class ProvidersService {
   ) {}
 
   async create(createProviderDto: any): Promise<Provider> {
-    const provider = this.providerRepository.create(createProviderDto as Partial<Provider>);
+    const provider = new Provider();
+    Object.assign(provider, createProviderDto);
     return await this.providerRepository.save(provider);
   }
 
