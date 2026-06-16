@@ -11,7 +11,7 @@ export class ProductsService {
   ) {}
 
   async create(createProductDto: any): Promise<Product> {
-    const product = this.productRepository.create(createProductDto);
+    const product = this.productRepository.create(createProductDto as Partial<Product>);
     return await this.productRepository.save(product);
   }
 
