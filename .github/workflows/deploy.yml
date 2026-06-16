@@ -18,7 +18,7 @@ jobs:
           username: ${{ secrets.VPS_USER }}
           key: ${{ secrets.SSH_PRIVATE_KEY }}
           source: "."
-          target: "/home/cesar/ventas_componentes"
+          target: "/home/cesar/ventas_componentes-"
 
       - name: Run deploy commands on VPS
         uses: appleboy/ssh-action@master
@@ -28,7 +28,7 @@ jobs:
           key: ${{ secrets.SSH_PRIVATE_KEY }}
           script: |
             set -e
-            cd /home/cesar/ventas_componentes
+            cd /home/cesar/ventas_componentes-
             npm install
             npm run build
             pm2 stop componentes-backend-api || true
